@@ -55,7 +55,7 @@ const Login = () => {
         <div className="auth-heading">
           <h1>Welcome back</h1>
           <p>
-            Log in to continue to GB-askme.
+            Log in to continue to GPE-askme.
           </p>
         </div>
 
